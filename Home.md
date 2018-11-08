@@ -12,7 +12,6 @@ gradle集成依赖 `compile 'com.github.jiangzhilin:androidUtils:1.0@aar'`
     repositories {
         google()
         jcenter()
-
         maven { url "https://jitpack.io" }
     }
 }`
