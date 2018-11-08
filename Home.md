@@ -6,9 +6,9 @@ gradle集成依赖 `compile 'com.github.jiangzhilin:androidUtils:1.0@aar'`
         classpath 'com.android.tools.build:gradle:2.3.3'
         classpath "com.jfrog.bintray.gradle:gradle-bintray-plugin:1.7.3"
     }
-}
+}`
 
-allprojects {
+`allprojects {
     repositories {
         google()
         jcenter()
