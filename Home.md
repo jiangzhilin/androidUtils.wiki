@@ -1,4 +1,4 @@
-gradle集成依赖 `compile 'com.github.jiangzhilin:androidUtils:1.0@aar'`
+gradle集成依赖 `compile 'com.github.jiangzhilin:androidUtils:1.0.2@aar'`
 主项目需要引入主依赖 `compile 'com.android.support:cardview-v7:26.0.0-alpha1'`
 项目根gradle 引入 \n
 `dependencies {
